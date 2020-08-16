@@ -1,1 +1,7 @@
 WIP
+
+### Modules required:
+The API of the localization system used in SimplixCore can be found in the simplixcore-common-api module and the implementation in the simplixcore-common-implementation module.
+
+![#1](https://i.imgur.com/06Zr1Iz.png)
+![#2](https://i.imgur.com/bZQCSPT.png)
