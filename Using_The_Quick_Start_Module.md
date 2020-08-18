@@ -9,3 +9,21 @@ It allows you to check whether the SimplixCore was properly installed on your se
   <url>https://repo.simplix.dev/repository/simplixsoft-public/</url>
 </repository>
 ```
+
+#### Spigot QuickStart module:
+```
+<dependency>
+  <groupId>dev.simplix</groupId>
+  <artifactId>simplixcore-minecraft-spigot-quickstart</artifactId>
+  <version>1.0-SNAPSHOT</version>
+</dependency>
+```
+
+#### BungeeCord QuickStart module:
+```
+<dependency>
+  <groupId>dev.simplix</groupId>
+  <artifactId>simplixcore-minecraft-bungeecord-quickstart</artifactId>
+  <version>1.0-SNAPSHOT</version>
+</dependency>
+```
