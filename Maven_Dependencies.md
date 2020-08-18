@@ -1,3 +1,13 @@
+#### Repository:
+
+```
+ <repository>
+  <id>SimplixPublic</id>
+  <url>https://repo.simplix.dev/repository/simplixsoft-public/</url>
+</repository>
+```
+
+
 Common 
 - common-api <br>
 - common-implementation <br>
