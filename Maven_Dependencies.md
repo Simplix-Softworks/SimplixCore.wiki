@@ -8,10 +8,17 @@
 ```
 
 
-Common 
-- common-api <br>
-- common-implementation <br>
-- common-tests <br>
+### Common 
+#### common-api <br>
+```
+<dependency>
+  <groupId>dev.simplix</groupId>
+  <artifactId>simplixcore-common-api</artifactId>
+  <version>1.0.0-SNAPSHOT</version>
+</dependency>
+```
+#### common-implementation <br>
+#### common-tests <br>
 
 Config <br>
 Http <br>
