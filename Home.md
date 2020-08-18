@@ -2,8 +2,8 @@ Welcome to the SimplixCore wiki!
   #### [Getting started](https://github.com/Simplix-Softworks/SimplixCore/wiki/Getting-started)
   Covers you with everything you need to know on how to get started real quick.
   ##### [Using the quickstart module](https://github.com/Simplix-Softworks/SimplixCore/wiki/Using_The_Quick_Start_Module)
-
-
+   On Spigot/BungeeCord it is advised to load the SimplixCore as a plugin. The QuickStart module is designed to make this process as easy as possible.
+ 
   #### [Maven Dependencies](https://github.com/Simplix-Softworks/SimplixCore/wiki/Maven_Dependencies)
   Contains every module that is used within SimplixCore.
   #### [How to use the Dependency-Injection](https://github.com/Simplix-Softworks/SimplixCore/wiki/How_to_use_the_Dependency-Injection)
