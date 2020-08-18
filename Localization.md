@@ -7,6 +7,14 @@ The API of the localization system used in SimplixCore can be found in the simpl
 ![#2](https://i.imgur.com/bZQCSPT.png)
 
 Common-API:
+
+```
+ <repository>
+  <id>SimplixPublic</id>
+  <url>https://repo.simplix.dev/repository/simplixsoft-public/</url>
+</repository>
+```
+
 ```
 <dependency>
   <groupId>dev.simplix</groupId>
