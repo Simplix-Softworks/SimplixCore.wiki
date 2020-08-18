@@ -1,5 +1,3 @@
-WIP
-
 ![T](https://i.imgur.com/deb7ut3.jpg)
 
   - [Getting started](https://github.com/Simplix-Softworks/SimplixCore/wiki/Getting-started)
