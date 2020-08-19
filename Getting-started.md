@@ -1,6 +1,9 @@
 ![T](https://i.imgur.com/deb7ut3.jpg)
 
- 
+HOW TO GET STARTED
+
+--> Table of contents 
+
   #### [Maven Dependencies](https://github.com/Simplix-Softworks/SimplixCore/wiki/Maven_Dependencies)
   Contains every module that is used within SimplixCore.
   #### [How to use the Dependency-Injection](https://github.com/Simplix-Softworks/SimplixCore/wiki/How_to_use_the_Dependency-Injection)
