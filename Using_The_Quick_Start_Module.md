@@ -27,3 +27,6 @@ It allows you to check whether the SimplixCore was properly installed on your se
   <version>1.0-SNAPSHOT</version>
 </dependency>
 ```
+
+### Usage:
+
