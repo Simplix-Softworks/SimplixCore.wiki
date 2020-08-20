@@ -15,7 +15,7 @@ The API of the localization system used in SimplixCore can be found in the simpl
 
 ```
  <repository>
-  <id>SimplixPublic</id>
+  <id>simplixsoft-public</id>
   <url>https://repo.simplix.dev/repository/simplixsoft-public/</url>
 </repository>
 ```
