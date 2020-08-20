@@ -3,14 +3,15 @@ WIP
 ### AbstractSimplixModule
 #### Adding interceptors (and why this is helpful)
 
-### @Component
+### Annotations
+#### @Component
 
-### @AlwaysConstruct
+#### @AlwaysConstruct
 
-### @ComponentInterceptor
+#### @ComponentInterceptor
 
-### @RequireModules
+#### @RequireModules
 
-### @ScanComponents
+#### @ScanComponents
 
-### @InjectorModule
+#### @InjectorModule
