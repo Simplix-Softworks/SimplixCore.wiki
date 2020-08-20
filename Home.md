@@ -16,6 +16,13 @@ Welcome to the SimplixCore wiki!
   #### [ListenerAPI](https://github.com/Simplix-Softworks/SimplixCore/wiki/ListenerAPI)
   A platform-independent ListenerAPI which easily allows you to listen for events and create your own.
 
+  ### [Permission-API](https://github.com/Simplix-Softworks/SimplixCore/wiki/PermissionsAPI)
+  ### [SQL](https://github.com/Simplix-Softworks/SimplixCore/wiki/SQL)
+  ### [Http](https://github.com/Simplix-Softworks/SimplixCore/wiki/Http)
+  ### [Sentry](https://github.com/Simplix-Softworks/SimplixCore/wiki/Sentry)
+  ### Utilities
+  -  #### [Converters](https://github.com/Simplix-Softworks/SimplixCore/wiki/Utils-Converters)
+
   #### [SQL](https://github.com/Simplix-Softworks/SimplixCore/wiki/SQL)
   SQL framework using HikariCP
 
