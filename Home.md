@@ -1,5 +1,5 @@
 Welcome to the SimplixCore wiki!
-  #### [Getting started](https://github.com/Simplix-Softworks/SimplixCore/wiki/Getting-started)
+  ### [Getting started](https://github.com/Simplix-Softworks/SimplixCore/wiki/Getting-started)
   Covers you with everything you need to know on how to get started real quick.
   ##### [Using the quickstart module](https://github.com/Simplix-Softworks/SimplixCore/wiki/Using_The_Quick_Start_Module)
    On Spigot/BungeeCord it is advised to load the SimplixCore as a plugin. The QuickStart module is designed to make this process as easy as possible.
