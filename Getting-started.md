@@ -12,4 +12,4 @@ You can see how to use the QuickStart module to check whether the SimplixPlugin 
 
 ### Next steps
 
-**Back to [table of contents](https://github.com/Simplix-Softworks/SimplixCore/wiki)**
+
