@@ -7,7 +7,12 @@
      - [Adding own modules](https://github.com/Simplix-Softworks/SimplixCore/wiki/Adding_own_modules)
   - [Localization](https://github.com/Simplix-Softworks/SimplixCore/wiki/Localization)
   - [ListenerAPI](https://github.com/Simplix-Softworks/SimplixCore/wiki/ListenerAPI)
+  - [Permission-API](https://github.com/Simplix-Softworks/SimplixCore/wiki/PermissionsAPI)
   - [SQL](https://github.com/Simplix-Softworks/SimplixCore/wiki/SQL)
+  - [Http](https://github.com/Simplix-Softworks/SimplixCore/wiki/Http)
+  - [Sentry](https://github.com/Simplix-Softworks/SimplixCore/wiki/Sentry)
+  - Utilities
+    - [Converters](https://github.com/Simplix-Softworks/SimplixCore/wiki/Utils-Converters)
   - [Create own library extension's](https://github.com/Simplix-Softworks/SimplixCore/wiki/Create_Own_Library_Extentions)
   - [Contribute](https://github.com/Simplix-Softworks/SimplixCore/wiki/Contribute)
      - [Formatting](https://github.com/Simplix-Softworks/SimplixCore/wiki/Formatting)
