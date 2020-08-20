@@ -7,7 +7,7 @@ The ListenerAPI is located in simplixcore-common-api. Specific Events for Minecr
 
 ```
  <repository>
-  <id>SimplixPublic</id>
+  <id>simplixsoft-public</id>
   <url>https://repo.simplix.dev/repository/simplixsoft-public/</url>
 </repository>
 ```
