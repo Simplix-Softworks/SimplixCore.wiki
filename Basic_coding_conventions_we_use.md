@@ -1,5 +1,3 @@
-WIP
-
 ### SOLID principles
 Using the solid principles is quite important to us.
 A brilliant guide to them can be found [here](https://www.baeldung.com/solid-principles).
