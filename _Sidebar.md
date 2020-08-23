@@ -13,7 +13,8 @@
   - [Sentry](https://github.com/Simplix-Softworks/SimplixCore/wiki/Sentry)
   - Utilities
     - [Converters](https://github.com/Simplix-Softworks/SimplixCore/wiki/Utils-Converters)
-  - [Create own library extension's](https://github.com/Simplix-Softworks/SimplixCore/wiki/Create_Own_Library_Extentions)
+  - [Dynamic library loader](https://github.com/Simplix-Softworks/SimplixCore/wiki/LibLoader)
+  - [Create own libraries](https://github.com/Simplix-Softworks/SimplixCore/wiki/Create_Own_Library_Extentions)
   - [Contribute](https://github.com/Simplix-Softworks/SimplixCore/wiki/Contribute)
      - [Formatting](https://github.com/Simplix-Softworks/SimplixCore/wiki/Formatting)
      - [Basic coding conventions we use](https://github.com/Simplix-Softworks/SimplixCore/wiki/Basic_coding_conventions_we_use)
