@@ -15,8 +15,6 @@ Welcome to the SimplixCore wiki!
   SimplixCore provides a clean way of localizing your software using i18n.
   #### [ListenerAPI](https://github.com/Simplix-Softworks/SimplixCore/wiki/ListenerAPI)
   A platform-independent ListenerAPI which easily allows you to listen for events and create your own.
-
-  ### [Permission-API](https://github.com/Simplix-Softworks/SimplixCore/wiki/PermissionsAPI)
   ### [SQL](https://github.com/Simplix-Softworks/SimplixCore/wiki/SQL)
   ### [Http](https://github.com/Simplix-Softworks/SimplixCore/wiki/Http)
   ### [Sentry](https://github.com/Simplix-Softworks/SimplixCore/wiki/Sentry)
