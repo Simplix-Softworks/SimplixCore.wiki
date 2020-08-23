@@ -4,20 +4,13 @@ The ListenerAPI is located in simplixcore-common-api. Specific Events for Minecr
 ![#2](https://i.imgur.com/JkNeeRE.png)
 
 ```
-<repository>
-  <id>SimplixPublic</id>
-  <url>https://repo.simplix.dev/repository/simplixsoft-public/</url>
-</repository>
-```
-
-### Dependencies:
-
-```
  <repository>
   <id>simplixsoft-public</id>
   <url>https://repo.simplix.dev/repository/simplixsoft-public/</url>
 </repository>
 ```
+
+### Dependencies:
 
 ```
 <dependency>
