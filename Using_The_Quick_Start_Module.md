@@ -29,4 +29,5 @@ It allows you to check whether the SimplixCore was properly installed on your se
 ```
 
 ### Usage:
+![](https://i.imgur.com/EPhvYv1.png)
 
