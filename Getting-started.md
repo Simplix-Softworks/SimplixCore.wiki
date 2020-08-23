@@ -7,9 +7,86 @@ You can see how to use the QuickStart module to check whether the SimplixPlugin 
 <br>
 
 ### Adding dependencies
+### BungeeCord
+```
+ <!-- If you wish to use it: The SimplixQuickStartModule
+         QuickStartModule needs to be se shaded -->
+    <dependency>
+      <groupId>dev.simplix</groupId>
+      <artifactId>simplixcore-minecraft-bungeecord-quickstart</artifactId>
+      <version>1.0-SNAPSHOT</version>
+    </dependency>
 
-### Registering your application
+    <!-- Simplix Dependencies for BungeeCord -->
+
+    <dependency>
+      <groupId>dev.simplix</groupId>
+      <artifactId>punishcontrol-common-api</artifactId>
+      <version>1.0.0-SNAPSHOT</version>
+    </dependency>
+
+    <dependency>
+      <groupId>dev.simplix</groupId>
+      <artifactId>simplixcore-common-api</artifactId>
+      <version>1.0.0-SNAPSHOT</version>
+      <scope>provided</scope>
+    </dependency>
+    <dependency>
+      <groupId>dev.simplix</groupId>
+      <artifactId>simplixcore-mineacraft-api</artifactId>
+      <version>1.0-SNAPSHOT</version>
+      <scope>provided</scope>
+    </dependency>
+
+    <dependency>
+      <groupId>dev.simplix</groupId>
+      <artifactId>simplixcore-minecraft-bungeecord-implementation</artifactId>
+      <version>1.0-SNAPSHOT</version>
+      <scope>provided</scope>
+    </dependency>
+```
+
+Spigot:
+
+```
+    <!-- If you wish to use it: The SimplixQuickStartModule
+         QuickStartModule needs to be se shaded -->
+    <dependency>
+      <groupId>dev.simplix</groupId>
+      <artifactId>simplixcore-minecraft-spigot-quickstart</artifactId>
+      <version>1.0-SNAPSHOT</version>
+    </dependency>
+
+    <!-- Simplix Dependencies for Spigot -->
+
+
+    <dependency>
+      <groupId>dev.simplix</groupId>
+      <artifactId>punishcontrol-common-implementation</artifactId>
+      <version>1.0.0-SNAPSHOT</version>
+      <scope>provided</scope>
+    </dependency>
+    <dependency>
+      <groupId>dev.simplix</groupId>
+      <artifactId>simplixcore-minecraft-spigot-implementation</artifactId>
+      <version>1.0-SNAPSHOT</version>
+      <scope>provided</scope>
+    </dependency>
+    <dependency>
+      <groupId>dev.simplix</groupId>
+      <artifactId>simplixcore-mineacraft-api</artifactId>
+      <version>1.0-SNAPSHOT</version>
+      <scope>provided</scope>
+    </dependency>
+```
+
+#### Standalone
+![Registering](https://i.imgur.com/EPhvYv1.png)
+
+#### BungeeCord / Spigot [using the Quickstart module](https://github.com/Simplix-Softworks/SimplixCore/wiki/Using_The_Quick_Start_Module)
 
 ### Next steps
+
+
 
 
