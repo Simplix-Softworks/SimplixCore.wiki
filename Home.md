@@ -26,7 +26,8 @@ Welcome to the SimplixCore wiki!
   #### [SQL](https://github.com/Simplix-Softworks/SimplixCore/wiki/SQL)
   SQL framework using HikariCP
 
-  #### [Create own library extentions](https://github.com/Simplix-Softworks/SimplixCore/wiki/Create_Own_Library_Extentions)
+  #### [Dynamic library loader](https://github.com/Simplix-Softworks/SimplixCore/wiki/LibLoader)
+  #### [Create own libraries](https://github.com/Simplix-Softworks/SimplixCore/wiki/Create_Own_Library_Extentions)
 
   #### [Contribute](https://github.com/Simplix-Softworks/SimplixCore/wiki/Contribute)
   The SimplixCore was designed with some coding conventions in mind. Here are the basic conventions to follow when contributing to the core.
