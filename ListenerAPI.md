@@ -4,7 +4,7 @@ The ListenerAPI is located in simplixcore-common-api. Specific Events for Minecr
 ![#2](https://i.imgur.com/JkNeeRE.png)
 
 ```
- <repository>
+<repository>
   <id>simplixsoft-public</id>
   <url>https://repo.simplix.dev/repository/simplixsoft-public/</url>
 </repository>
@@ -29,7 +29,7 @@ The ListenerAPI is located in simplixcore-common-api. Specific Events for Minecr
 ```
 
 ### Basic structure
-The SimplixPlattform makes use of its own Event & Listener system. It is needed for our own standalone applications as well as for our plugins. It also contains some abstracted and therefore platform independent events from Spigot/BungeeCord. The SimplixCore handles calling these events on the given platform. You can just start Listening for the given events from the simplixcore-minecraft-api module.
+The Simplix platform makes use of its own event and listener system. It is needed for our own standalone applications as well as for our plugins. It also contains some abstracted and therefore platform independent events from Spigot/BungeeCord. The SimplixCore handles calling these events on the given platform. You can just start listening for the given events from the simplixcore-minecraft-api module.
 
 ### Creating listeners
 Hello world listener:
