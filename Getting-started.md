@@ -21,12 +21,6 @@ You can see how to use the QuickStart module to check whether the SimplixPlugin 
 
     <dependency>
       <groupId>dev.simplix</groupId>
-      <artifactId>punishcontrol-common-api</artifactId>
-      <version>1.0.0-SNAPSHOT</version>
-    </dependency>
-
-    <dependency>
-      <groupId>dev.simplix</groupId>
       <artifactId>simplixcore-common-api</artifactId>
       <version>1.0.0-SNAPSHOT</version>
       <scope>provided</scope>
@@ -59,13 +53,6 @@ Spigot:
 
     <!-- Simplix Dependencies for Spigot -->
 
-
-    <dependency>
-      <groupId>dev.simplix</groupId>
-      <artifactId>punishcontrol-common-implementation</artifactId>
-      <version>1.0.0-SNAPSHOT</version>
-      <scope>provided</scope>
-    </dependency>
     <dependency>
       <groupId>dev.simplix</groupId>
       <artifactId>simplixcore-minecraft-spigot-implementation</artifactId>
