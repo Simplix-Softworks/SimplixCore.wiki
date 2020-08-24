@@ -81,7 +81,7 @@ Spigot:
 ```
 
 #### Standalone
-```
+```java
 import dev.simplix.core.common.CommonSimplixModule;
 import dev.simplix.core.common.aop.SimplixApplication;
 import dev.simplix.core.common.inject.SimplixInstaller;
@@ -104,7 +104,7 @@ public class ExampleSimplixApplication {
 
 #### BungeeCord / Spigot [using the Quickstart module](https://github.com/Simplix-Softworks/SimplixCore/wiki/Using_The_Quick_Start_Module)
 
-```
+```java
 import dev.simplix.core.common.CommonSimplixModule;
 import dev.simplix.core.common.aop.SimplixApplication;
 import dev.simplix.core.common.inject.SimplixInstaller;
