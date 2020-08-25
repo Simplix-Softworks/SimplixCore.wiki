@@ -1,7 +1,3 @@
-WIP
-Example Listener here.
-
-
 ### Dependencies
 
 #### BungeeCord
