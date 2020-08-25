@@ -38,7 +38,7 @@ SimplixInstaller
             new DynamicCommandsSimplixModule(this),
             new DynamicListenersSimplixModule(this));
 ```
-Now your listener will be registered automatically
+Now your command will be registered automatically
 ```java
 import dev.simplix.core.common.aop.Component;
 import dev.simplix.core.minecraft.bungeecord.dynamiccommands.DynamicCommandsSimplixModule;
