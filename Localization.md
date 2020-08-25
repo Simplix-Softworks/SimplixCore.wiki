@@ -1,43 +1,41 @@
-WIP
-
-The SimplixCore localization system is designed to be as versatile as possible. With it you can easily achieve an per player localization on your server (E.G. English messages for people from English speaking countries, Spanish for people from Spanish speaking countries, etc.)
-In opposition to the common YAML based localization techniques, SimplixCore uses property based localization files which comes with great support for IDEs such as IntelliJ.
-
+## Localization
+The SimplixCore localization system is designed to be as versatile as possible. With it you can easily achieve an per player localization on your server (e.g. English messages for people from English speaking countries, Spanish for people from Spanish speaking countries, etc.)
+In opposition to the common YAML based localization techniques, SimplixCore uses property based localization files which comes with great support for IDEs such as IntelliJ IDEA:
 ![IntelliJ](https://i.imgur.com/Ja2TqvC.png)
 
 ### Modules required:
-The API of the localization system used in SimplixCore can be found in the simplixcore-common-api module and its implementation in the simplixcore-common-implementation module.
+The API of the localization system used in SimplixCore can be found in the `simplixcore-common-api` module and its implementation in the `simplixcore-common-implementation` module.
 
-![#1](https://i.imgur.com/06Zr1Iz.png)
-![#2](https://i.imgur.com/bZQCSPT.png)
-
-### Dependencies:
-
+### Creating a LocalizationManager
+First you have to create an instance of `LocalizationManager` using the `LocalizationManagerFactory`. You can obtain an instance of that using dependency injection:
+```java
+@ApplicationModule("Example")
+public final class LocalizationModule extends AbstractSimplixModule {  
+  
+  @Provides  
+  @Privacy(Level.PRIVATE)
+  public LocalizationManager localizationManager(LocalizationManagerFactory factory) {  
+    return factory.create(new File("plugins/Example/lang"));  
+  }
+   
+}
 ```
- <repository>
-  <id>simplixsoft-public</id>
-  <url>https://repo.simplix.dev/repository/simplixsoft-public/</url>
-</repository>
-```
+The `create`  method requires an instance of `java.io.File` which points to the directory where all properties files are located.
+Our new `LocalizationManager` will also be available for dependency injection since we created a method provider binding by using `@Provides` (this will only work in modules).
+**Notice:** Don't forget to set the privacy level to `Level.PRIVATE` since you only want to let your own application use your `LocalizationManager`.
 
+### Usage
+To localize a given `String` you need to call the `localized` method of `LocalizationManager`:
+```java
+String localized = localizationManager.localized("test-string", Locale.GERMAN);
 ```
-<dependency>
-  <groupId>dev.simplix</groupId>
-  <artifactId>simplixcore-common-api</artifactId>
-  <version>1.0.0-SNAPSHOT</version>
-</dependency>
-```
+As you can see, you also need to pass the targeted `Locale` to the method.
 
-```
-<dependency>
-  <groupId>dev.simplix</groupId>
-  <artifactId>simplixcore-common-implementation</artifactId>
-  <version>1.0.0-SNAPSHOT</version>
-</dependency>
-```
+### Fallback strategies
+Sometimes your translation may be incomplete. In such case, SimplixCore has a fallback strategy:
+ - Check if a translation is available for the fallback locale
+ - If yes, use this translation otherwise return the fallback string
 
-### Creating an localization manager
-
-### Creating an localized Command
-
+You can set your fallback locale using the mutator method `fallbackLocale`. The default fallback locale is `Locale.ENGLISH`.
+You can set your fallback string using the mutator method `fallbackString`. The default fallback string is `N/A`.
 
