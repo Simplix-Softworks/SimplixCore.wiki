@@ -6,7 +6,7 @@ Welcome to the SimplixCore wiki!
  
   #### [Maven Dependencies](https://github.com/Simplix-Softworks/SimplixCore/wiki/Maven_Dependencies)
   Contains every module that is used within SimplixCore.
-  #### [How to use the Dependency-Injection](https://github.com/Simplix-Softworks/SimplixCore/wiki/How_to_use_the_Dependency-Injection)
+  #### [How to use the Dependency-Injection](https://github.com/Simplix-Softworks/SimplixCore/wiki/How%20to%20use%20the%20Dependency%20Injection)
   Covers everything you need to know about the inbuild Dependency-Injection framework using [Guice](https://github.com/google/guice).
   ##### [Auto register listeners](https://github.com/Simplix-Softworks/SimplixCore/wiki/Auto_register_listeners)
   ##### [Auto register commands](https://github.com/Simplix-Softworks/SimplixCore/wiki/Auto_register_commands)
