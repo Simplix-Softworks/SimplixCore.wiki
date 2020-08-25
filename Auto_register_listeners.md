@@ -31,3 +31,31 @@ Example Listener here.
     <version>1.0-SNAPSHOT</version>
 </dependency>
 ```
+
+Adding to the required modules to the place you register your application as a SimplixApplication.
+```java
+SimplixInstaller
+        .instance()
+        .register(
+            getClass(),
+            new CommonSimplixModule(),
+            new DynamicCommandsSimplixModule(this),
+            new DynamicListenersSimplixModule(this));
+```
+Now your listener will be registered automatically
+```
+import dev.simplix.core.common.aop.Component;
+import dev.simplix.core.minecraft.bungeecord.dynamiclisteners.DynamicListenersSimplixModule;
+import net.md_5.bungee.api.event.ChatEvent;
+import net.md_5.bungee.api.plugin.Listener;
+import net.md_5.bungee.event.EventHandler;
+
+@Component(DynamicListenersSimplixModule.class)
+public class ExampleListener implements Listener {
+
+  @EventHandler
+  public void chat(final ChatEvent chatEvent) {
+
+  }
+}
+```
