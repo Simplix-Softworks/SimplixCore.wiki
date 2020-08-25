@@ -43,7 +43,7 @@ SimplixInstaller
             new DynamicListenersSimplixModule(this));
 ```
 Now your listener will be registered automatically
-```
+```java
 import dev.simplix.core.common.aop.Component;
 import dev.simplix.core.minecraft.bungeecord.dynamiclisteners.DynamicListenersSimplixModule;
 import net.md_5.bungee.api.event.ChatEvent;
