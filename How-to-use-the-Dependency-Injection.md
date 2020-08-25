@@ -86,6 +86,9 @@ Only usable in combination with `@SimplixApplication`. This advises the `Simplix
 #### @ApplicationModule
 This marks a class for automatic `Module` detection during module scanning. The annotated module needs to have an accessible default constructor. Otherwise please register the module using `@RequireModules` or using the `register` method of `SimplixInstaller`.
 
+#### @Privacy
+SimplixApplications can depend on each other. An application called `A` which is depending on an application called `B` can access every binding of application `B`. In some cases (e.g. localization) you won't want to let other applications access some bindings of your application. In that case you can annotate that binding with `@Privacy(Level.PRIVATE)`.
+
 ### Getting Components without injection.
 When you want to utilize the features of depdency injection, go for it. But don't construct components using their constructor. This will result in a new instance which is different from the one Guice is using for other components. Use something like that instead:
 ```java
