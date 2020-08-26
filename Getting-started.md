@@ -119,7 +119,7 @@ What you have done so far was creating an application/plugin that now has access
 But at the moment it is not using any of them.
 As the next step, it is recommended to learn how to use the [dependency-injection](https://github.com/Simplix-Softworks/SimplixCore/wiki/How_to_use_the_Dependency-Injection) build into The SimplixCore to its fullest potential.
 If you are using the SimplixCore as a plugin it is highly recommended to learn how to use the dependency system of the 
-SimplixPlattform to learn how to load libraries dynamically instead of making them blooding your jar.
+SimplixPlattform to learn how to load libraries dynamically instead of making them bloating your jar.
 
 
 
