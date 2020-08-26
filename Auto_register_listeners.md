@@ -4,11 +4,6 @@
 ```
 <dependency>
     <groupId>dev.simplix</groupId>
-    <artifactId>simplixcore-minecraft-bungeecord-dynamiccommands</artifactId>
-    <version>1.0-SNAPSHOT</version>
- </dependency>
- <dependency>
-    <groupId>dev.simplix</groupId>
     <artifactId>simplixcore-minecraft-bungeecord-dynamiclisteners</artifactId>
     <version>1.0-SNAPSHOT</version>
 </dependency>
@@ -17,11 +12,6 @@
 #### Spigot
 ```
 <dependency>
-    <groupId>dev.simplix</groupId>
-    <artifactId>simplixcore-minecraft-spigot-dynamiccommands</artifactId>
-    <version>1.0-SNAPSHOT</version>
- </dependency>
- <dependency>
     <groupId>dev.simplix</groupId>
     <artifactId>simplixcore-minecraft-spigot-dynamiclisteners</artifactId>
     <version>1.0-SNAPSHOT</version>
@@ -33,9 +23,7 @@ Adding to the required modules to the place you register your application as a S
 SimplixInstaller
         .instance()
         .register(
-            getClass(),
-            new CommonSimplixModule(),
-            new DynamicCommandsSimplixModule(this),
+            ExamplePlugin.class
             new DynamicListenersSimplixModule(this));
 ```
 Now your listener will be registered automatically
