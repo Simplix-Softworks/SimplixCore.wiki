@@ -6,11 +6,6 @@
     <groupId>dev.simplix</groupId>
     <artifactId>simplixcore-minecraft-bungeecord-dynamiccommands</artifactId>
     <version>1.0-SNAPSHOT</version>
- </dependency>
- <dependency>
-    <groupId>dev.simplix</groupId>
-    <artifactId>simplixcore-minecraft-bungeecord-dynamiclisteners</artifactId>
-    <version>1.0-SNAPSHOT</version>
 </dependency>
 ```
 
@@ -20,23 +15,16 @@
     <groupId>dev.simplix</groupId>
     <artifactId>simplixcore-minecraft-spigot-dynamiccommands</artifactId>
     <version>1.0-SNAPSHOT</version>
- </dependency>
- <dependency>
-    <groupId>dev.simplix</groupId>
-    <artifactId>simplixcore-minecraft-spigot-dynamiclisteners</artifactId>
-    <version>1.0-SNAPSHOT</version>
 </dependency>
 ```
 
-Adding to the required modules to the place you register your application as a SimplixApplication.
+You need to pass an instance of `DynamicCommandsSimplixModule` to the `register` method:
 ```java
 SimplixInstaller
         .instance()
         .register(
-            getClass(),
-            new CommonSimplixModule(),
-            new DynamicCommandsSimplixModule(this),
-            new DynamicListenersSimplixModule(this));
+            ExamplePlugin.class,
+            new DynamicCommandsSimplixModule());
 ```
 Now your command will be registered automatically
 ```java
