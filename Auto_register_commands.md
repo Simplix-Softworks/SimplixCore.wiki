@@ -26,7 +26,7 @@ SimplixInstaller
             ExamplePlugin.class,
             new DynamicCommandsSimplixModule());
 ```
-Now your command will be registered automatically
+Now your command will be registered automatically, if it is a component which needs to be bound at `DynamicCommandsSimplixModule`. Example:
 ```java
 import dev.simplix.core.common.aop.Component;
 import dev.simplix.core.minecraft.bungeecord.dynamiccommands.DynamicCommandsSimplixModule;
