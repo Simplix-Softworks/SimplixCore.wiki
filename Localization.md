@@ -13,7 +13,7 @@ First you have to create an instance of `LocalizationManager` using the `Localiz
 public final class LocalizationModule extends AbstractSimplixModule {  
   
   @Provides  
-  @Privacy(Level.PRIVATE)
+  @Private
   public LocalizationManager localizationManager(LocalizationManagerFactory factory) {  
     return factory.create(new File("plugins/Example/lang"));  
   }
