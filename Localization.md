@@ -23,7 +23,7 @@ public final class LocalizationModule extends AbstractSimplixModule {
 The `create`  method requires an instance of `java.io.File` which points to the directory where all properties files are located.
 Our new `LocalizationManager` will also be available for dependency injection since we created a method provider binding by using `@Provides` (this will only work in modules).
 
-**Notice:** Don't forget to set the privacy level to `Level.PRIVATE` since you only want to let your own application use your `LocalizationManager`.
+**Notice:** Don't forget to set the privacy level since you only want to let your own application use your `LocalizationManager`.
 
 ### Usage
 To localize a given `String` you need to call the `localized` method of `LocalizationManager`:
