@@ -12,20 +12,20 @@ You can see how to use the QuickStart module to check whether the SimplixPlugin 
  <!-- If you wish to use it: The SimplixQuickStartModule
          QuickStartModule needs to be se shaded -->
     <dependency>
-      <groupId>dev.simplix</groupId>
+      <groupId>dev.simplix.core</groupId>
       <artifactId>simplixcore-minecraft-bungeecord-quickstart</artifactId>
       <version>1.0-SNAPSHOT</version>
     </dependency>
 
 
     <dependency>
-      <groupId>dev.simplix</groupId>
+      <groupId>dev.simplix.core</groupId>
       <artifactId>simplixcore-common-api</artifactId>
       <version>1.0.0-SNAPSHOT</version>
       <scope>provided</scope>
     </dependency>
     <dependency>
-      <groupId>dev.simplix</groupId>
+      <groupId>dev.simplix.core</groupId>
       <artifactId>simplixcore-mineacraft-api</artifactId>
       <version>1.0-SNAPSHOT</version>
       <scope>provided</scope>
@@ -38,13 +38,13 @@ Spigot:
     <!-- If you wish to use it: The SimplixQuickStartModule
          QuickStartModule needs to be se shaded -->
     <dependency>
-      <groupId>dev.simplix</groupId>
+      <groupId>dev.simplix.core</groupId>
       <artifactId>simplixcore-minecraft-spigot-quickstart</artifactId>
       <version>1.0-SNAPSHOT</version>
     </dependency>
 
     <dependency>
-      <groupId>dev.simplix</groupId>
+      <groupId>dev.simplix.core</groupId>
       <artifactId>simplixcore-mineacraft-api</artifactId>
       <version>1.0-SNAPSHOT</version>
       <scope>provided</scope>
