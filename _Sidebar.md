@@ -8,8 +8,6 @@
   - [Localization](https://github.com/Simplix-Softworks/SimplixCore/wiki/Localization)
   - [ListenerAPI](https://github.com/Simplix-Softworks/SimplixCore/wiki/ListenerAPI)
   - [SQL](https://github.com/Simplix-Softworks/SimplixCore/wiki/SQL)
-  - [Http](https://github.com/Simplix-Softworks/SimplixCore/wiki/Http)
-  - [Sentry](https://github.com/Simplix-Softworks/SimplixCore/wiki/Sentry)
   - Utilities
     - [Converters](https://github.com/Simplix-Softworks/SimplixCore/wiki/Utils-Converters)
   - [Dynamic library loader](https://github.com/Simplix-Softworks/SimplixCore/wiki/LibLoader)
