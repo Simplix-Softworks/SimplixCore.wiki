@@ -18,7 +18,7 @@ This image shows the Dependency Injection model of a SimplixApplication. Continu
 The injector is the heart of Dependency Injection. It holds the information about every configured module and its components. The injector is used to inject constructor parameters or get instances from configured bindings. Every application has its own injector.
 
 ### Modules
-Modules  are used to divide components from specific aspects from each other. For example having a `BungeeCordModule` and a `SpigotModule` ensures that components bound to the `SpigotModule` are only usable in contexts where the `SpigotModule` is available.
+Modules  are used to divide components from specific aspects from each other. For example, having a `BungeeCordModule` and a `SpigotModule` ensures that components bound to the `SpigotModule` are only usable in contexts where the `SpigotModule` is available.
 
 #### Bindings
 You can configure own bindings to a module. A binding describes the relation between a Key and its Provider. See https://github.com/google/guice/wiki/Bindings for further information on that.
@@ -88,10 +88,10 @@ Only usable in combination with `@SimplixApplication`. This advises the `Simplix
 This marks a class for automatic `Module` detection during module scanning. The annotated module needs to have an accessible default constructor. Otherwise please register the module using `@RequireModules` or using the `register` method of `SimplixInstaller`.
 
 #### @Private
-SimplixApplications can depend on each other. An application called `A` which is depending on an application called `B` can access every binding of application `B`. In some cases (e.g. localization) you won't want to let other applications access some bindings of your application. In that case you can annotate that binding with `@Private`.
+SimplixApplications can depend on each other. An application called `A` which is depending on an application called `B` can access every binding of application `B`. In some cases (e.g. localization) you won't want to let other applications access some bindings of your application. In that case, you can annotate that binding with `@Private`.
 
 ### Getting Components without injection.
-When you want to utilize the features of depdency injection, go for it. But don't construct components using their constructor. This will result in a new instance which is different from the one Guice is using for other components. Use something like that instead:
+When you want to utilize the features of dependency injection, go for it. But don't construct components using their constructor. This will result in a new instance which is different from the one Guice is using for other components. Use something like that instead:
 ```java
 CarSqlHandler sqlHandler = SimplixInstaller.instance().injector(MyApplication.class).getInstance(CarSqlHandler.class);
 ```
