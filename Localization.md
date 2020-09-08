@@ -34,7 +34,7 @@ String localized = localizationManager.localized("test-string", Locale.GERMAN);
 As you can see, you also need to pass the targeted `Locale` to the method.
 
 ### Fallback strategies
-Sometimes your translation may be incomplete. In such case, SimplixCore has a fallback strategy:
+Sometimes your translation may be incomplete. In such a case, SimplixCore has a fallback strategy:
  - Check if a translation is available for the fallback locale
  - If yes, use this translation otherwise return the fallback string
 
