@@ -14,7 +14,7 @@ The ListenerAPI is located in simplixcore-common-api. Specific Events for Minecr
 
 ```
 <dependency>
-  <groupId>dev.simplix</groupId>
+  <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-common-api</artifactId>
   <version>1.0.0-SNAPSHOT</version>
 </dependency>
@@ -22,7 +22,7 @@ The ListenerAPI is located in simplixcore-common-api. Specific Events for Minecr
 
 ```
 <dependency>
-  <groupId>dev.simplix</groupId>
+  <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-api</artifactId>
   <version>1.0.0-SNAPSHOT</version>
 </dependency>
