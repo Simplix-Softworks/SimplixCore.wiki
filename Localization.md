@@ -1,7 +1,7 @@
 # Localization
 
-The SimplixCore localization system is designed to be as versatile as possible. With it you can easily achieve an per player localization on your server (e.g. English messages for people from English speaking countries, Spanish for people from Spanish speaking countries, etc.)
-In opposition to the common YAML based localization techniques, SimplixCore uses property based localization files which comes with great support for IDEs such as IntelliJ IDEA:
+The SimplixCore localization system is designed to be as versatile as possible. With it, you can easily achieve a per player localization on your server (e.g. English messages for people from English speaking countries, Spanish for people from Spanish speaking countries, etc.)
+In opposition to the common YAML based localization techniques, SimplixCore uses property-based localization files which comes with great support for IDEs such as IntelliJ IDEA:
 ![IntelliJ](https://i.imgur.com/Ja2TqvC.png)
 
 ### Modules required:
