@@ -5,7 +5,7 @@
      - [Auto register listeners](https://github.com/Simplix-Softworks/SimplixCore/wiki/Auto_register_listeners)
      - [Auto register commands](https://github.com/Simplix-Softworks/SimplixCore/wiki/Auto_register_commands)
   - [Localization](https://github.com/Simplix-Softworks/SimplixCore/wiki/Localization)
-  - [ListenerAPI](https://github.com/Simplix-Softworks/SimplixCore/wiki/ListenerAPI)
+  - [Listener API](https://github.com/Simplix-Softworks/SimplixCore/wiki/ListenerAPI)
   - [SQL](https://github.com/Simplix-Softworks/SimplixCore/wiki/SQL)
   - [Dynamic library loader](https://github.com/Simplix-Softworks/SimplixCore/wiki/LibLoader)
   - [Create own libraries](https://github.com/Simplix-Softworks/SimplixCore/wiki/Create_Own_Library_Extentions)
