@@ -7,10 +7,10 @@
   - [Localization](https://github.com/Simplix-Softworks/SimplixCore/wiki/Localization)
   - [ListenerAPI](https://github.com/Simplix-Softworks/SimplixCore/wiki/ListenerAPI)
   - [SQL](https://github.com/Simplix-Softworks/SimplixCore/wiki/SQL)
-  - Utilities
-    - [Converters](https://github.com/Simplix-Softworks/SimplixCore/wiki/Utils-Converters)
   - [Dynamic library loader](https://github.com/Simplix-Softworks/SimplixCore/wiki/LibLoader)
   - [Create own libraries](https://github.com/Simplix-Softworks/SimplixCore/wiki/Create_Own_Library_Extentions)
+  - Utilities
+    - [Converters](https://github.com/Simplix-Softworks/SimplixCore/wiki/Utils-Converters)
   - [Contribute](https://github.com/Simplix-Softworks/SimplixCore/wiki/Contribute)
      - [Formatting](https://github.com/Simplix-Softworks/SimplixCore/wiki/Formatting)
      - [Basic coding conventions we use](https://github.com/Simplix-Softworks/SimplixCore/wiki/Basic_coding_conventions_we_use)
