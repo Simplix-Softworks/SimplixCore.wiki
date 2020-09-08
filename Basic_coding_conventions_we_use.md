@@ -1,5 +1,6 @@
+# Basic coding conventions we use
 ### SOLID principles
-Using the solid principles is quite important to us.
+Using solid principles is quite important to us.
 A brilliant guide to them can be found [here](https://www.baeldung.com/solid-principles).
 
 ### Nullable handling
