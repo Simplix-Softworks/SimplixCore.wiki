@@ -1,12 +1,12 @@
 # Basic coding conventions we use
-### SOLID principles
+## SOLID principles
 Using solid principles is quite important to us.
 A brilliant guide to them can be found [here](https://www.baeldung.com/solid-principles).
 
-### Effective Java
+## Effective Java
 We generally emphasize the principles shown in the book [Effective Java](https://www.oracle.com/java/technologies/effectivejava.html)
 
-### Null handling
+## Null handling
 
 > "Null sucks." -Doug Lea 
 >
