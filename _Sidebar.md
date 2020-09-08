@@ -1,3 +1,4 @@
+  - [Introduction](https://github.com/Simplix-Softworks/SimplixCore/wiki/Home)
   - [Getting started](https://github.com/Simplix-Softworks/SimplixCore/wiki/Getting-started)
      - [Using the quickstart module](https://github.com/Simplix-Softworks/SimplixCore/wiki/Using_The_Quick_Start_Module)
   - [Maven Dependencies](https://github.com/Simplix-Softworks/SimplixCore/wiki/Maven_Dependencies)
