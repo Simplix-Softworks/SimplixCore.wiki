@@ -1,3 +1,5 @@
+# Auto register listeners
+
 ### Dependencies
 
 #### BungeeCord
