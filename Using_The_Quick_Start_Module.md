@@ -31,6 +31,7 @@ It allows you to check whether the SimplixCore was properly installed on your se
 ### Usage:
 This example was made for BungeeCord but it also applies for Spigot.
 
+```java
 import dev.simplix.core.common.CommonSimplixModule;
 import dev.simplix.core.common.aop.SimplixApplication;
 import dev.simplix.core.common.inject.SimplixInstaller;
@@ -72,5 +73,5 @@ public class ExampleSimplixPlugin extends Plugin {
             new DynamicListenersSimplixModule(this));
   }
 }
-
+```
 
