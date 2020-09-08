@@ -14,7 +14,7 @@ We generally emphasize the principles shown in the book [Effective Java](https:/
 - #### @NonNull
 All parameters of public methods that may not take in a null value must be annotated with lombok's [@NonNull](https://projectlombok.org/features/NonNull).
 - #### Optional
-All public methods must return an optional instead. 
+All public methods that can return a nullable value must return an optional instead.
 A reference to the java.lang.Optional can be found [here](https://www.baeldung.com/java-optional)
 - #### @Nullable
 All parameters that might take in a null value must be annotated with JetBrains @Nullable annotation.
