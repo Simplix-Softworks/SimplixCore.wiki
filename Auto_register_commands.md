@@ -1,3 +1,5 @@
+# Auto register commands
+
 ### Dependencies
 
 #### BungeeCord
