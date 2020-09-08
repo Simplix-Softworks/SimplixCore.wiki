@@ -1,5 +1,6 @@
-## Dependency Injection (DI) in SimplixCore using Guice
-SimplixCore utilizes enterprise level development techniques powered by Google to ensure fast development by reducing the need for boilerplate code. If you want to learn more about the used Dependency Injection framework [Guice](https://github.com/google/guice), you can check out the [wiki](https://github.com/google/guice/wiki).
+# Dependency Injection (DI) in SimplixCore using Guice
+
+SimplixCore utilizes enterprise-level development techniques powered by Google to ensure fast development by reducing the need for boilerplate code. If you want to learn more about the used Dependency Injection framework [Guice](https://github.com/google/guice), you can check out the [wiki](https://github.com/google/guice/wiki).
 
 ### What is Dependency Injection?
 According to Wikipedia:
