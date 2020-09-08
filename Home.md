@@ -23,6 +23,7 @@ Welcome to the SimplixCore wiki!
   SQL framework using HikariCP
 
   #### [Dynamic library loader](https://github.com/Simplix-Softworks/SimplixCore/wiki/LibLoader)
+  Stop blooding your jar file with shaded dependencies. The SimplixPlattform allows to create and load libraries for your .jar file.
   #### [Create own libraries](https://github.com/Simplix-Softworks/SimplixCore/wiki/Create_Own_Library_Extentions)
 
   #### [Contribute](https://github.com/Simplix-Softworks/SimplixCore/wiki/Contribute)
