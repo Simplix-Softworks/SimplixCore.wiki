@@ -3,11 +3,15 @@
 Using solid principles is quite important to us.
 A brilliant guide to them can be found [here](https://www.baeldung.com/solid-principles).
 
-### Nullable handling
+### Null handling
+
+> "Null sucks." -Doug Lea 
+>
+> "I call it my billion-dollar mistake." - Sir C. A. R. Hoare, on his invention of the null reference
 #### @NonNull
-All parameters of public methods that may not take in a null value must be annotated with lomboks' [@NonNull](https://projectlombok.org/features/NonNull).
+All parameters of public methods that may not take in a null value must be annotated with lombok's [@NonNull](https://projectlombok.org/features/NonNull).
 #### Optional
-All public methods that must return an optional instead. 
+All public methods must return an optional instead. 
 A reference to the java.lang.Optional can be found [here](https://www.baeldung.com/java-optional)
 #### @Nullable
 All parameters that might take in a null value must be annotated with JetBrains @Nullable annotation.
