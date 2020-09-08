@@ -1,5 +1,3 @@
-WIP
-
 ### Applying code style in IntelliJ
 ![](https://i.imgur.com/G7Td5Ul.png)
 ![](https://i.imgur.com/fYt9TB3.png)
