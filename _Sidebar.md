@@ -4,7 +4,6 @@
   - [How to use the Dependency-Injection](https://github.com/Simplix-Softworks/SimplixCore/wiki/How%20to%20use%20the%20Dependency-Injection)
      - [Auto register listeners](https://github.com/Simplix-Softworks/SimplixCore/wiki/Auto_register_listeners)
      - [Auto register commands](https://github.com/Simplix-Softworks/SimplixCore/wiki/Auto_register_commands)
-     - [Adding own modules](https://github.com/Simplix-Softworks/SimplixCore/wiki/Adding_own_modules)
   - [Localization](https://github.com/Simplix-Softworks/SimplixCore/wiki/Localization)
   - [ListenerAPI](https://github.com/Simplix-Softworks/SimplixCore/wiki/ListenerAPI)
   - [SQL](https://github.com/Simplix-Softworks/SimplixCore/wiki/SQL)
