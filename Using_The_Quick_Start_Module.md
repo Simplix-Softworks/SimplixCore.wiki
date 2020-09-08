@@ -29,5 +29,48 @@ It allows you to check whether the SimplixCore was properly installed on your se
 ```
 
 ### Usage:
-![](https://i.imgur.com/EPhvYv1.png)
+This example was made for BungeeCord but it also applies for Spigot.
+
+import dev.simplix.core.common.CommonSimplixModule;
+import dev.simplix.core.common.aop.SimplixApplication;
+import dev.simplix.core.common.inject.SimplixInstaller;
+import dev.simplix.core.minecraft.bungeecord.dynamiccommands.DynamicCommandsSimplixModule;
+import dev.simplix.core.minecraft.bungeecord.dynamiclisteners.DynamicListenersSimplixModule;
+import dev.simplix.core.minecraft.bungeecord.quickstart.SimplixQuickStart;
+import net.md_5.bungee.api.ProxyServer;
+import net.md_5.bungee.api.plugin.Plugin;
+
+@SimplixApplication(
+    name = "SimplixExample",
+    version = "1.0.0",
+    authors = "SimplixSoftworks",
+    dependencies = "SimplixCore")
+public class ExampleSimplixPlugin extends Plugin {
+
+  @Override
+  public void onEnable() {
+    // Registering the class with the @SimplixApplication
+    if (!SimplixQuickStart.ensureSimplixCore(this)) {
+      ProxyServer.getInstance().getLogger().severe("SimplixCore wasn't found...");
+      /*
+       * Handling the lack of the SimplixCore here...
+       * Example possibilities
+       * 1) Try to download it
+       * 2) Disable plugin
+       * and or Encourage user to install it using
+       * /simplix install (will be automatically registered by the SimplixQuickStartModule when the plugin is not present)
+       */
+      return;
+    }
+
+    SimplixInstaller
+        .instance()
+        .register(
+            getClass(),
+            new CommonSimplixModule(),
+            new DynamicCommandsSimplixModule(this),
+            new DynamicListenersSimplixModule(this));
+  }
+}
+
 
