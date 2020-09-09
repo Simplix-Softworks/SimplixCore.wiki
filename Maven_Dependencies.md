@@ -3,7 +3,7 @@
 #### Repository:
 
 ```
- <repository>
+<repository>
   <id>simplixsoft-public</id>
   <url>https://repo.simplix.dev/repository/simplixsoft-public/</url>
 </repository>
