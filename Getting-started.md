@@ -7,7 +7,7 @@ You can see how to use the QuickStart module to check whether the SimplixPlugin 
 ### Adding dependencies
 #### BungeeCord
 ```xml
-<!-- If you wish to use it: The SimplixQuickStartModule QuickStartModule needs to be se shaded -->
+<!-- If you wish to use it: The SimplixQuickStartModule QuickStartModule needs to be shaded -->
 <dependency>
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-bungeecord-quickstart</artifactId>
@@ -29,7 +29,7 @@ You can see how to use the QuickStart module to check whether the SimplixPlugin 
 #### Spigot:
 
 ```xml
-<!-- If you wish to use it: The SimplixQuickStartModule QuickStartModule needs to be se shaded -->
+<!-- If you wish to use it: The SimplixQuickStartModule QuickStartModule needs to be shaded -->
 <dependency>
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-spigot-quickstart</artifactId>
