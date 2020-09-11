@@ -37,6 +37,12 @@ You can see how to use the QuickStart module to check whether the SimplixPlugin 
 </dependency>
 <dependency>
   <groupId>dev.simplix.core</groupId>
+  <artifactId>simplixcore-common-api</artifactId>
+  <version>1.0.0-SNAPSHOT</version>
+  <scope>provided</scope>
+</dependency>
+<dependency>
+  <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-mineacraft-api</artifactId>
   <version>1.0-SNAPSHOT</version>
   <scope>provided</scope>
