@@ -5,6 +5,13 @@ You can see how to use the QuickStart module to check whether the SimplixPlugin 
 <br>
 
 ### Adding dependencies
+This is the repository to use:
+```xml
+<repository>
+  <id>exceptionflug</id>
+  <url>https://mvn.exceptionflug.de/repository/exceptionflug-public/</url>
+</repository>
+```
 #### BungeeCord
 ```xml
 <!-- If you wish to use it: The SimplixQuickStartModule QuickStartModule needs to be shaded -->
