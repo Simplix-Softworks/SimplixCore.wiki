@@ -67,6 +67,7 @@ import dev.simplix.core.common.inject.SimplixInstaller;
     version = "1.0.0",
     authors = "SimplixSoftworks",
     dependencies = "SimplixCore")
+@ScanComponents("dev.simplix.core")
 public class ExampleSimplixApplication {
 
   @Override
@@ -79,7 +80,7 @@ public class ExampleSimplixApplication {
 ```
 
 #### BungeeCord / Spigot [using the Quickstart module](https://github.com/Simplix-Softworks/SimplixCore/wiki/Using_The_Quick_Start_Module)
-
+ExampleSimplixPlugin.java
 ```java
 import dev.simplix.core.common.CommonSimplixModule;
 import dev.simplix.core.common.aop.SimplixApplication;
@@ -110,7 +111,22 @@ public class ExampleSimplixPlugin extends Plugin {
   }
 }
 ```
+ExampleApplication.java
+```java
+package com.simplixsoft.example.common;
 
+import dev.simplix.core.common.aop.ScanComponents;
+import dev.simplix.core.common.aop.SimplixApplication;
+
+@SimplixApplication(name = "SimplixExample",
+                    version = "1.0",
+                    authors = "Exceptionflug",
+                    dependencies = "SimplixCore",
+                    workingDirectory = "plugins/SimplixExample")
+@ScanComponents("com.simplixsoft.example") // Scan common base package
+public class ExampleApplication {
+}
+```
 ### Next steps
 What you have done so far was creating an application/plugin that now has access to all possibilities the SimplixPlattform has to offer.
 But at the moment it is not using any of them.
