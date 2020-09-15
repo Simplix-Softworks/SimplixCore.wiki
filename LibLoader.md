@@ -1,6 +1,4 @@
 # Dynamic Library Loader
-WIP
-
 ### Benefits over shading
 
 Due to file size constraints on plugin hosting services like SpigotMC, some plugins with shaded dependencies might eventually become too large to upload.
