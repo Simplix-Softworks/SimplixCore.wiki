@@ -28,6 +28,7 @@ For Spigot & BungeeCord the SimplixCore works as a plugin. You don't have to sha
 
   ## Libraries
   Stop blooding your jar file with shaded dependencies. The SimplixPlattform allows you to create and load libraries for your .jar file.
+ - ### [Basics](https://github.com/Simplix-Softworks/SimplixCore/wiki/Basics)
  - ### [Dynamic library loader](https://github.com/Simplix-Softworks/SimplixCore/wiki/LibLoader)
  - ### [Create own libraries](https://github.com/Simplix-Softworks/SimplixCore/wiki/Create_Own_Library_Extentions)
  - ### [Libraries](https://github.com/Simplix-Softworks/SimplixCore/wiki/Libraries)
