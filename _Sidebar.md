@@ -14,6 +14,7 @@
    - [Libraries](https://github.com/Simplix-Softworks/SimplixCore/wiki/Libraries)
   - Utilities
     - [Converters](https://github.com/Simplix-Softworks/SimplixCore/wiki/Utils-Converters)
+    - [Updater](https://github.com/Simplix-Softworks/SimplixCore/wiki/Utils-Updater)
   - Contribute 
      - [Formatting](https://github.com/Simplix-Softworks/SimplixCore/wiki/Formatting)
      - [Basic coding conventions we use](https://github.com/Simplix-Softworks/SimplixCore/wiki/Basic_coding_conventions_we_use)
