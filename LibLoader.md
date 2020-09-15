@@ -82,3 +82,10 @@ Now let's see the log output:
 And now let's see our plugins folder.
 ![](https://i.imgur.com/Zh1Zoka.png)
 
+### Depending on SimplixLibaries
+SimplixLibraries are libraries that can be loaded as SimplixApplications so they can make use of the dependency injection capabilities of the SimplixCore.
+You can simply add another dependency to the class you have annotated with the @SimplixApplication annotation.
+```
+@SimplixApplication(name = "Example", version = "1.0", authors = "SimplixSoftworks", dependencies = "NAME-OF-LIBRARY-HERE")
+``` 
+
