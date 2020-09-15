@@ -47,5 +47,40 @@ How would our dependencies.json look like now?
 }
 ```
 
+This is everything codewise we need. Now let's see what will happen when our application starts up.
+```
+[18:51:54 INFO] [dev.simplix.core.common.libloader.SimpleLibraryLoader]: [Simplix | LibLoader] Loaded encapsulated library kotlinx-coroutines-core-1.3.9.jar for application Example
+```
+![](https://i.imgur.com/VKn4DHU.png)
+
 
 ### Depending on plugins.
+You can also depend on plugins that will need to be enabled for your plugin to work. Let's assume that one of your plugins requires the [Protocolize](https://github.com/exceptionflug/protocolize) plugin to work.
+
+```
+{
+  "repositories": [
+    {
+      "id": "exceptionflug",
+      "url": "https://mvn.exceptionflug.de/repository/exceptionflug-public/"
+    }
+  ],
+  "dependencies": [
+    {
+      "groupId": "de.exceptionflug",
+      "artifactId": "protocolize-plugin",
+      "version": "${protocolize.version}",
+      "type": "plugin"
+    }
+  ]
+}
+```
+
+Now let's see the log output:
+```
+[19:27:28 INFO] [dev.simplix.core.common.inject.SimplixInstaller]: [Simplix | Bootstrap] Example: Load dependency de.exceptionflug:protocolize-plugin:1.6.5-SNAPSHOT from repository...
+```
+
+And now let's see our plugins folder.
+![](https://i.imgur.com/Zh1Zoka.png)
+
