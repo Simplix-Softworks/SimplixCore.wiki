@@ -8,7 +8,7 @@
   - [Localization](https://github.com/Simplix-Softworks/SimplixCore/wiki/Localization)
   - [Listener API](https://github.com/Simplix-Softworks/SimplixCore/wiki/ListenerAPI)
   - [SQL](https://github.com/Simplix-Softworks/SimplixCore/wiki/SQL)
- - Libraries 
+ - [Libraries] (https://github.com/Simplix-Softworks/SimplixCore/wiki/Libraries) 
    - [Dynamic library loader](https://github.com/Simplix-Softworks/SimplixCore/wiki/LibLoader)
    - [Create own libraries](https://github.com/Simplix-Softworks/SimplixCore/wiki/Create_Own_Library_Extentions)
    - [Libraries](https://github.com/Simplix-Softworks/SimplixCore/wiki/Libraries)
