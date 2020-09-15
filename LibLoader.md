@@ -18,7 +18,7 @@ We want to make use of the coroutines that Kotlin provides. The .jar file can be
  <dependency>
    <groupId>org.jetbrains.kotlinx</groupId>
    <artifactId>kotlinx-coroutines-core</artifactId>
-   <version>1.2.1</version>
+   <version>1.3.9</version>
   <scope>provided</scope> <!-- Must be provided now -->
 </dependency>
 ```
