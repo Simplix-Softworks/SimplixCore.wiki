@@ -34,6 +34,7 @@ For Spigot & BungeeCord the SimplixCore works as a plugin. You don't have to sha
 
   ## Utilities
   -  ### [Converters](https://github.com/Simplix-Softworks/SimplixCore/wiki/Utils-Converters)
+  -  ### [Updaters](https://github.com/Simplix-Softworks/SimplixCore/wiki/Utils-Updaters)
 
   ## Contribute
   The SimplixCore was designed with some coding conventions in mind. Here are the basic conventions to follow when contributing to the core.
