@@ -51,7 +51,7 @@ This is everything codewise we need. Now let's see what will happen when our app
 ```
 [18:51:54 INFO] [dev.simplix.core.common.libloader.SimpleLibraryLoader]: [Simplix | LibLoader] Loaded encapsulated library kotlinx-coroutines-core-1.3.9.jar for application Example
 ```
-![](https://i.imgur.com/VKn4DHU.png)
+![](https://i.imgur.com/6OOm0E0.png)
 
 
 ### Depending on plugins.
