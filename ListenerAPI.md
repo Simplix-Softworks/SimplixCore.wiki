@@ -1,10 +1,5 @@
 # Listener API
 
-The ListenerAPI is located in simplixcore-common-api. Specific Events for Minecraft are found in the simplixcore-minecraft-api module.
-
-![#1](https://i.imgur.com/CiYTGob.png)
-![#2](https://i.imgur.com/
-
 ### Dependencies required:
 The API of the ListenerAPI system used in SimplixCore can be found in the `simplixcore-common-api` module.
 To just make use of the Listener API, no other dependencies than described in [getting started](https://github.com/Simplix-Softworks/SimplixCore/wiki/Getting-started) are required. However, the specific events (that will be called automatically for by the SimplixCore-Plugin) can be found in the `simplixcore-minecraft-api` package.
