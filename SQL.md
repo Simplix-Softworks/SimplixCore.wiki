@@ -1,6 +1,7 @@
 # Bundled SQL library
 SimplixCore offers you to use a customizable library for sql operations. It's extensible and offers support for connection pools like [HikariCP](https://github.com/brettwooldridge/HikariCP).
-## Maven dependency
+
+### Dependencies required
 At first you need to add the following dependency to your pom file.
 ```xml
 <dependency>  
@@ -10,13 +11,13 @@ At first you need to add the following dependency to your pom file.
   <scope>provided</scope>  
 </dependency>
 ```
-On Spigot & BungeeCord you don't need to shade this into your jar or load this as library. It's bundled within the SimplixCore binary. Otherwise for standalone applications since there is no SimplixCore binary to load.
+On Spigot & BungeeCord you don't need to shade this into your jar or load this as a library. It's bundled within the SimplixCore binary. Otherwise for standalone applications since there is no SimplixCore binary to load.
 ## Getting started
-At first you need to obtain an instance of `SqlDatabaseConnection`. You create such an instance using the following static factory method:
+At first, you need to obtain an instance of `SqlDatabaseConnection`. You create such an instance using the following static factory method:
 ```java
 SqlDatabaseConnection.hikari(host, user, password, port, database);
 ```
-This will create a pooled connection to the database using HikariCP. If you want to customize some options you can instanciate the `SqlDatabaseConnection` using its constructor:
+This will create a pooled connection to the database using HikariCP. If you want to customize some options you can instantiate the `SqlDatabaseConnection` using its constructor:
 ```java
 new SqlDatabaseConnection(dataSource, host, user, password, port, database, connectionHandler);
 ```
