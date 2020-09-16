@@ -17,6 +17,7 @@
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-common-api</artifactId>
   <version>1.0.0-SNAPSHOT</version>
+  <!-- <scope>compile/provided</scope> -->
 </dependency>
 ```
 #### common-implementation <br>
@@ -25,6 +26,7 @@
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-common-implementation</artifactId>
   <version>1.0.0-SNAPSHOT</version>
+  <!-- <scope>compile/provided</scope> -->
 </dependency>
 ```
 #### common-tests <br>
@@ -44,6 +46,7 @@
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-config</artifactId>
   <version>1.0-SNAPSHOT</version>
+  <!-- <scope>compile/provided</scope> -->
 </dependency>
 ```
 
@@ -54,6 +57,7 @@
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-http</artifactId>
   <version>1.0-SNAPSHOT</version>
+  <!-- <scope>compile/provided</scope> -->
 </dependency>
 ```
 #### SQL
@@ -62,6 +66,7 @@
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-database-sql</artifactId>
   <version>1.0-SNAPSHOT</version>
+  <!-- <scope>compile/provided</scope> -->
 </dependency>
 ```
 
@@ -72,6 +77,7 @@
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-mineacraft-api</artifactId>
   <version>1.0-SNAPSHOT</version>
+  <!-- <scope>compile/provided</scope> -->
 </dependency>
 ```
 
@@ -82,6 +88,7 @@
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-bungeecord-dynamiccommands</artifactId>
   <version>1.0-SNAPSHOT</version>
+  <!-- <scope>compile/provided</scope> -->
 </dependency>
 ```
 ##### minecraft-bungeecord-dynamiclisteners <br>
@@ -90,6 +97,7 @@
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-bungeecord-dynamiclisteners</artifactId>
   <version>1.0-SNAPSHOT</version>
+  <!-- <scope>compile/provided</scope> -->
 </dependency>
 ```
 ##### minecraft-bungeecord-implementation <br>
@@ -98,6 +106,7 @@
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-bungeecord-implementation</artifactId>
   <version>1.0-SNAPSHOT</version>
+  <!-- <scope>compile/provided</scope> -->
 </dependency>
 ```
 ##### minecraft-bungeecord-plugin <br>
@@ -106,6 +115,7 @@
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-bungeecord-plugin</artifactId>
   <version>1.0-SNAPSHOT</version>
+  <!-- <scope>compile/provided</scope> -->
 </dependency>
 ```
 ##### minecraft-bungeecord-quickstart <br>
@@ -114,6 +124,7 @@
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-bungeecord-quickstart</artifactId>
   <version>1.0-SNAPSHOT</version>
+  <!-- <scope>compile/provided</scope> -->
 </dependency>
 ```
 ##### minecraft-bungeecord-slf4j <br>
@@ -122,6 +133,7 @@
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-bungeecord-slf4j</artifactId>
   <version>1.0-SNAPSHOT</version>
+  <!-- <scope>compile/provided</scope> -->
 </dependency>
 ```
 ##### minecraft-bungeecord-tests <br>
@@ -130,6 +142,7 @@
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-bungeecord-test</artifactId>
   <version>1.0-SNAPSHOT</version>
+  <!-- <scope>compile/provided</scope> -->
 </dependency>
 ```
 #### minecraft-spigot <br>
@@ -139,6 +152,7 @@
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-spigot-dynamiccommands</artifactId>
   <version>1.0-SNAPSHOT</version>
+  <!-- <scope>compile/provided</scope> -->
 </dependency>
 ```
 ##### minecraft-spigot-dynamiclisteners <br>
@@ -147,6 +161,7 @@
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-spigot-dynamiclisteners</artifactId>
   <version>1.0-SNAPSHOT</version>
+  <!-- <scope>compile/provided</scope> -->
 </dependency>
 ```
 ##### minecraft-spigot-implementation <br>
@@ -155,6 +170,7 @@
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-spigot-implementation</artifactId>
   <version>1.0-SNAPSHOT</version>
+  <!-- <scope>compile/provided</scope> -->
 </dependency>
 ```
 ##### minecraft-spigot-plugin <br>
@@ -163,6 +179,7 @@
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-spigot-plugin</artifactId>
   <version>1.0-SNAPSHOT</version>
+  <!-- <scope>compile/provided</scope> -->
 </dependency>
 ```
 ##### minecraft-spigot-quickstart <br>
@@ -171,6 +188,7 @@
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-spigot-quickstart</artifactId>
   <version>1.0-SNAPSHOT</version>
+  <!-- <scope>compile/provided</scope> -->
 </dependency>
 ```
 ##### minecraft-spigot-tests <br>
@@ -179,5 +197,6 @@
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-spigot-tests</artifactId>
   <version>1.0-SNAPSHOT</version>
+  <!-- <scope>compile/provided</scope> -->
 </dependency>
 ```
