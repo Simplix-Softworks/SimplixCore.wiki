@@ -6,22 +6,6 @@ The converters are located in the simplixcore-common-api.
 All classes of the Converter system are located in the `simplixcore-common-api` module.
 No other dependencies than described in [getting started](https://github.com/Simplix-Softworks/SimplixCore/wiki/Getting-started) are required. 
 
-```xml
-<repository>
-  <id>simplixsoft-public</id>
-  <url>https://repo.simplix.dev/repository/simplixsoft-public/</url>
-</repository>
-```
-
-```xml
-<dependency>
-  <groupId>dev.simplix.core</groupId>
-  <artifactId>simplixcore-common-api</artifactId>
-  <version>1.0.0-SNAPSHOT</version>
-</dependency>
-```
-
-
 ### Usage
 
 ```java
