@@ -1,7 +1,7 @@
 # Auto register commands
 
 ### Dependencies
-The extensions for the automatic listener registration are located in platform-specific modules. The exact dependencies can be found below.
+The extensions for the automatic command registration are located in platform-specific modules. The exact dependencies can be found below.
 #### BungeeCord
 ```xml
 <dependency>
