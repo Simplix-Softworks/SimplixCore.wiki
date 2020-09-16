@@ -8,6 +8,7 @@
     <groupId>dev.simplix</groupId>
     <artifactId>simplixcore-minecraft-bungeecord-dynamiclisteners</artifactId>
     <version>1.0-SNAPSHOT</version>
+    <scope>provided</scope>
 </dependency>
 ```
 
@@ -17,6 +18,7 @@
     <groupId>dev.simplix</groupId>
     <artifactId>simplixcore-minecraft-spigot-dynamiclisteners</artifactId>
     <version>1.0-SNAPSHOT</version>
+    <scope>provided</scope>
 </dependency>
 ```
 
