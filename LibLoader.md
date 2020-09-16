@@ -80,7 +80,7 @@ Now let's see the log output:
 ```
 
 And now let's see our plugins folder.
-![](https://i.imgur.com/Zh1Zoka.png)
+![](https://i.imgur.com/mjN6ASO.jpg)
 
 ### Depending on SimplixLibaries
 SimplixLibraries are libraries that can be loaded as SimplixApplications so they can make use of the dependency injection capabilities of the SimplixCore.
