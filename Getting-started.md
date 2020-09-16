@@ -12,6 +12,23 @@ This is the repository to use:
   <url>https://repo.simplix.dev/repository/simplixsoft-public/</url>
 </repository>
 ```
+### Standalone
+
+```xml
+<dependency>
+  <groupId>dev.simplix.core</groupId>
+  <artifactId>simplixcore-common-api</artifactId>
+  <version>1.0.0-SNAPSHOT</version>
+  <scope>provided</scope>
+</dependency>
+<dependency>
+  <groupId>dev.simplix.core</groupId>
+  <artifactId>simplixcore-common-implementation</artifactId>
+  <version>1.0.0-SNAPSHOT</version>
+  <scope>provided</scope>
+</dependency>
+```
+
 #### BungeeCord
 ```xml
 <!-- If you wish to use it: The SimplixQuickStartModule QuickStartModule needs to be shaded -->
@@ -55,6 +72,8 @@ This is the repository to use:
   <scope>provided</scope>
 </dependency>
 ```
+
+### Initialization
 
 #### Standalone
 ```java
