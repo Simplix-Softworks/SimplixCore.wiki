@@ -12,7 +12,7 @@ At first you need to add the following dependency to your pom file.
 </dependency>
 ```
 On Spigot & BungeeCord you don't need to shade this into your jar or load this as a library. It's bundled within the SimplixCore binary. Otherwise for standalone applications since there is no SimplixCore binary to load.
-## Getting started
+### Getting started
 At first, you need to obtain an instance of `SqlDatabaseConnection`. You create such an instance using the following static factory method:
 ```java
 SqlDatabaseConnection.hikari(host, user, password, port, database);
@@ -22,9 +22,9 @@ This will create a pooled connection to the database using HikariCP. If you want
 new SqlDatabaseConnection(dataSource, host, user, password, port, database, connectionHandler);
 ```
 Where `dataSource` needs to be an instance of `javax.sql.DataSource` and connectionHandler an instance of `dev.simplix.core.database.sql.handlers.SqlConnectionHandler`.
-## How to use
+### How to use
 The SqlDatabaseConnection class provides multiple methods to interact with the database.
-### prepare()
+##### prepare()
 The prepare-method is the easiest of them. It just executes a statement and does nothing return.
 ```java
 databaseConnection.prepare("UPDATE example SET name=? WHERE uuid=?", ps -> {  
@@ -32,7 +32,7 @@ databaseConnection.prepare("UPDATE example SET name=? WHERE uuid=?", ps -> {
   ps.setString(2, uuid.toString());  
 });
 ```
-### query()
+##### query()
 The query method is used to retrieve data from the database.
 ```java
 Map<String, Object> data = databaseConnection.query("SELECT * FROM example WHERE name=?",   
