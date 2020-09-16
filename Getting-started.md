@@ -147,7 +147,7 @@ public class ExampleApplication {
 }
 ```
 ### Next steps
-What you have done so far was creating an application/plugin that now has access to all possibilities the SimplixPlattform has to offer.
+What you have done so far, was creating an application/plugin that now has access to all possibilities the SimplixPlattform has to offer.
 But at the moment it is not using any of them.
 As the next step, it is recommended to learn how to use the [dependency-injection](https://github.com/Simplix-Softworks/SimplixCore/wiki/How%20to%20use%20the%20Dependency-Injection) build into The SimplixCore to its fullest potential.
 If you are using the SimplixCore as a plugin it is highly recommended to learn how to use the dependency system of the 
