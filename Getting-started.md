@@ -8,8 +8,8 @@ You can see how to use the QuickStart module to check whether the SimplixPlugin 
 This is the repository to use:
 ```xml
 <repository>
-  <id>exceptionflug</id>
-  <url>https://mvn.exceptionflug.de/repository/exceptionflug-public/</url>
+  <id>simplixsoft-public</id>
+  <url>https://repo.simplix.dev/repository/simplixsoft-public/</url>
 </repository>
 ```
 #### BungeeCord
