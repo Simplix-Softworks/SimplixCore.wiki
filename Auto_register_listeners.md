@@ -1,10 +1,11 @@
 # Auto register listeners
 
 ### Dependencies required
+The extensions for automatic registration of listeners are located in platform-specific modules. The exact dependencies can be found below.
 #### BungeeCord
 ```xml
 <dependency>
-    <groupId>dev.simplix</groupId>
+    <groupId>dev.simplix.core</groupId>
     <artifactId>simplixcore-minecraft-bungeecord-dynamiclisteners</artifactId>
     <version>1.0-SNAPSHOT</version>
     <scope>provided</scope>
@@ -14,7 +15,7 @@
 #### Spigot
 ```xml
 <dependency>
-    <groupId>dev.simplix</groupId>
+    <groupId>dev.simplix.core</groupId>
     <artifactId>simplixcore-minecraft-spigot-dynamiclisteners</artifactId>
     <version>1.0-SNAPSHOT</version>
     <scope>provided</scope>
