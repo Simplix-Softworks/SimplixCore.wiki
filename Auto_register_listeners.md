@@ -1,7 +1,8 @@
 # Auto register listeners
 
 ### Dependencies required
-The extensions for the automatic listener registration are located in platform-specific modules. The exact dependencies can be found below.#### BungeeCord
+The extensions for the automatic listener registration are located in platform-specific modules. The exact dependencies can be found below.
+#### BungeeCord
 ```xml
 <dependency>
     <groupId>dev.simplix.core</groupId>
