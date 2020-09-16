@@ -1,6 +1,7 @@
 # Basics
 ### Library
 The libraries that get dynamically loaded from the SimplixCore for a given SimplixApplication are .jar files contained in the ./libraries folder.
+
 ![Library](https://i.imgur.com/yuc70Yn.png)  
 
 ### SimplixLibrary
