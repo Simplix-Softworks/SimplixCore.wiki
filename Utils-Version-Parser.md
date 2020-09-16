@@ -5,7 +5,7 @@ WIP
 # Converters
 
 ### Modules
-The Updater API is located in the simplixcore-common-api. 
+The Version API is located in the simplixcore-common-api. 
 
 ### Repository & Dependencies:
 
