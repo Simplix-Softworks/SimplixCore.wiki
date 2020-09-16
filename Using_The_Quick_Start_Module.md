@@ -5,7 +5,7 @@ It allows you to check whether the SimplixCore was properly installed on your se
 
 ### Maven Dependencies
 
-```
+```xml
  <repository>
   <id>SimplixPublic</id>
   <url>https://repo.simplix.dev/repository/simplixsoft-public/</url>
@@ -13,7 +13,7 @@ It allows you to check whether the SimplixCore was properly installed on your se
 ```
 
 #### Spigot QuickStart module:
-```
+```xml
 <dependency>
   <groupId>dev.simplix</groupId>
   <artifactId>simplixcore-minecraft-spigot-quickstart</artifactId>
@@ -22,7 +22,7 @@ It allows you to check whether the SimplixCore was properly installed on your se
 ```
 
 #### BungeeCord QuickStart module:
-```
+```xml
 <dependency>
   <groupId>dev.simplix</groupId>
   <artifactId>simplixcore-minecraft-bungeecord-quickstart</artifactId>
