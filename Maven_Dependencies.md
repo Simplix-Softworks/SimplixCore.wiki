@@ -2,7 +2,7 @@
 
 #### Repository:
 
-```
+```xml
 <repository>
   <id>simplixsoft-public</id>
   <url>https://repo.simplix.dev/repository/simplixsoft-public/</url>
@@ -12,15 +12,15 @@
 
 ### Common 
 #### common-api <br>
-```
+```xml
 <dependency>
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-common-api</artifactId>
   <version>1.0.0-SNAPSHOT</version>
 </dependency>
-```
+```xml
 #### common-implementation <br>
-```
+```xml
 <dependency>
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-common-implementation</artifactId>
@@ -29,7 +29,7 @@
 ```
 #### common-tests <br>
 
-```
+```xml
 <dependency>
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-common-tests</artifactId>
@@ -39,7 +39,7 @@
 
 ### Config <br>
 
-```
+```xml
 <dependency>
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-config</artifactId>
@@ -49,7 +49,7 @@
 
 ### Http <br>
 ### Database <br>
-```
+```xml
 <dependency>
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-http</artifactId>
@@ -57,7 +57,7 @@
 </dependency>
 ```
 #### SQL
-```
+```xml
 <dependency>
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-database-sql</artifactId>
@@ -67,7 +67,7 @@
 
 ### Minecraft 
 #### minecraft-api <br>
-```
+```xml
 <dependency>
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-mineacraft-api</artifactId>
@@ -77,7 +77,7 @@
 
 #### minecraft-bungeecord <br>
 ##### minecraft-bungeecord-dynamiccommands <br>
-```
+```xml
 <dependency>
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-bungeecord-dynamiccommands</artifactId>
@@ -85,7 +85,7 @@
 </dependency>
 ```
 ##### minecraft-bungeecord-dynamiclisteners <br>
-```
+```xml
 <dependency>
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-bungeecord-dynamiclisteners</artifactId>
@@ -93,7 +93,7 @@
 </dependency>
 ```
 ##### minecraft-bungeecord-implementation <br>
-```
+```xml
 <dependency>
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-bungeecord-implementation</artifactId>
@@ -101,7 +101,7 @@
 </dependency>
 ```
 ##### minecraft-bungeecord-plugin <br>
-```
+```xml
 <dependency>
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-bungeecord-plugin</artifactId>
@@ -109,7 +109,7 @@
 </dependency>
 ```
 ##### minecraft-bungeecord-quickstart <br>
-```
+```xml
 <dependency>
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-bungeecord-quickstart</artifactId>
@@ -117,7 +117,7 @@
 </dependency>
 ```
 ##### minecraft-bungeecord-slf4j <br>
-```
+```xml
 <dependency>
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-bungeecord-slf4j</artifactId>
@@ -125,7 +125,7 @@
 </dependency>
 ```
 ##### minecraft-bungeecord-tests <br>
-```
+```xml
 <dependency>
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-bungeecord-test</artifactId>
@@ -134,7 +134,7 @@
 ```
 #### minecraft-spigot <br>
 ##### minecraft-spigot-dynamiccommands <br>
-```
+```xml
 <dependency>
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-spigot-dynamiccommands</artifactId>
@@ -142,7 +142,7 @@
 </dependency>
 ```
 ##### minecraft-spigot-dynamiclisteners <br>
-```
+```xml
 <dependency>
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-spigot-dynamiclisteners</artifactId>
@@ -150,7 +150,7 @@
 </dependency>
 ```
 ##### minecraft-spigot-implementation <br>
-```
+```xml
 <dependency>
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-spigot-implementation</artifactId>
@@ -158,7 +158,7 @@
 </dependency>
 ```
 ##### minecraft-spigot-plugin <br>
-```
+```xml
 <dependency>
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-spigot-plugin</artifactId>
@@ -174,7 +174,7 @@
 </dependency>
 ```
 ##### minecraft-spigot-tests <br>
-```
+```xml
 <dependency>
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-spigot-tests</artifactId>
