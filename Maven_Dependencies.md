@@ -1,4 +1,5 @@
 # Maven Dependencies
+This lists all maven modules that are used in the SimplixCore
 
 #### Repository:
 
