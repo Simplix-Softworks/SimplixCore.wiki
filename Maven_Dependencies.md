@@ -18,7 +18,7 @@
   <artifactId>simplixcore-common-api</artifactId>
   <version>1.0.0-SNAPSHOT</version>
 </dependency>
-```xml
+```
 #### common-implementation <br>
 ```xml
 <dependency>
