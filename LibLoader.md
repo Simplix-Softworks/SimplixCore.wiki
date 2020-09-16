@@ -80,6 +80,7 @@ Now let's see the log output:
 ```
 
 And now let's see our plugins folder.
+
 ![](https://i.imgur.com/mjN6ASO.jpg)
 
 ### Depending on SimplixLibaries
