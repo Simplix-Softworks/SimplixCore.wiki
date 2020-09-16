@@ -3,7 +3,7 @@
 ### Dependencies
 
 #### BungeeCord
-```
+```xml
 <dependency>
     <groupId>dev.simplix</groupId>
     <artifactId>simplixcore-minecraft-bungeecord-dynamiccommands</artifactId>
@@ -12,7 +12,7 @@
 ```
 
 #### Spigot
-```
+```xml
 <dependency>
     <groupId>dev.simplix</groupId>
     <artifactId>simplixcore-minecraft-spigot-dynamiccommands</artifactId>
