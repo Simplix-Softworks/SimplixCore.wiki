@@ -2,7 +2,9 @@
 
 ### Modules
 The converters are located in the simplixcore-common-api. 
-### Repository & Dependencies:
+### Dependencies required:
+All classes of the Converter system are located in the `simplixcore-common-api` module.
+No other dependencies than described in [getting started](https://github.com/Simplix-Softworks/SimplixCore/wiki/Getting-started) are required. 
 
 ```xml
 <repository>
