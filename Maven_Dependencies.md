@@ -166,7 +166,7 @@
 </dependency>
 ```
 ##### minecraft-spigot-quickstart <br>
-```
+```xml
 <dependency>
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-spigot-quickstart</artifactId>
