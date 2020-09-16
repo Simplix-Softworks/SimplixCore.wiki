@@ -4,8 +4,9 @@ The SimplixCore localization system is designed to be as versatile as possible. 
 In opposition to the common YAML based localization techniques, SimplixCore uses property-based localization files which comes with great support for IDEs such as IntelliJ IDEA:
 ![IntelliJ](https://i.imgur.com/Ja2TqvC.png)
 
-### Modules required:
+### Dependencies required
 The API of the localization system used in SimplixCore can be found in the `simplixcore-common-api` module and its implementation in the `simplixcore-common-implementation` module.
+ No other dependencies than described in [getting started](https://github.com/Simplix-Softworks/SimplixCore/wiki/Getting-started) are required. 
 
 ### Creating a LocalizationManager
 First you have to create an instance of `LocalizationManager` using the `LocalizationManagerFactory`. You can obtain an instance of that using dependency injection:
