@@ -1,7 +1,6 @@
 # Auto register listeners
 
-### Dependencies
-
+### Dependencies required
 #### BungeeCord
 ```xml
 <dependency>
