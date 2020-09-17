@@ -1,5 +1,5 @@
 
-# Dynamic Library Loader
+# Dependency Loader
 
 ### Benefits over shading
 
