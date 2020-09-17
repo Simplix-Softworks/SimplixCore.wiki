@@ -8,6 +8,7 @@ The extensions for the automatic command registration are located in platform-sp
     <groupId>dev.simplix</groupId>
     <artifactId>simplixcore-minecraft-bungeecord-dynamiccommands</artifactId>
     <version>1.0-SNAPSHOT</version>
+    <scope>provided</scope>
 </dependency>
 ```
 
@@ -17,6 +18,7 @@ The extensions for the automatic command registration are located in platform-sp
     <groupId>dev.simplix</groupId>
     <artifactId>simplixcore-minecraft-spigot-dynamiccommands</artifactId>
     <version>1.0-SNAPSHOT</version>
+    <scope>provided</scope>
 </dependency>
 ```
 
