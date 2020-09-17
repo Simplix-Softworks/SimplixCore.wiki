@@ -15,10 +15,15 @@ If you want to benefit from SimplixCore's version checking, you need to place a 
   }  
 }
 ```
+
 `versionPattern`: Optional, only needed when using a non standard versioning scheme.
+
 `versionFetcherClass`: Required, the class that will be used for querying the latest version number.
+
 `versionFetcher`: Required, a serialized instance of the VersionFetcher class.
+
 `updateDownloaderClass`: Optional, only needed if you want to automatically download the update file. The class that is beeing used for downloading the update.
+
 `updateDownloader`: Optional, only needed if you want to automatically download the update file. A serialized instance of the UpdateDownloader class.
 
 ### Available version fetchers
