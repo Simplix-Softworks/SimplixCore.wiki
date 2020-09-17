@@ -21,7 +21,7 @@ This will create a pooled connection to the database using HikariCP. If you want
 ```java
 new SqlDatabaseConnection(dataSource, host, user, password, port, database, connectionHandler);
 ```
-Where `dataSource` needs to be an instance of `javax.sql.DataSource` and connectionHandler an instance of `dev.simplix.core.database.sql.handlers.SqlConnectionHandler`.
+Where `dataSource` needs to be an instance of `javax.sql.DataSource` and `connectionHandler` an instance of `dev.simplix.core.database.sql.handlers.SqlConnectionHandler`.
 ## ResultSetTransformer
 The library provides an easy way to convert a ResultSet to any object you want to have. For example storing an instance of `ResultSetTransformer<T>` in a field:
 ```java
