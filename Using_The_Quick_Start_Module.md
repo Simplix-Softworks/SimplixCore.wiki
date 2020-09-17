@@ -43,18 +43,11 @@ import dev.simplix.core.minecraft.bungeecord.quickstart.SimplixQuickStart;
 import net.md_5.bungee.api.ProxyServer;
 import net.md_5.bungee.api.plugin.Plugin;
 
-@SimplixApplication(
-    name = "SimplixExample",
-    version = "1.0.0",
-    authors = "SimplixSoftworks",
-    dependencies = "SimplixCore")
 public class ExampleSimplixPlugin extends Plugin {
 
   @Override
   public void onEnable() {
-    // Registering the class with the @SimplixApplication
     if (!SimplixQuickStart.ensureSimplixCore(this)) {
-      ProxyServer.getInstance().getLogger().severe("SimplixCore wasn't found...");
       /*
        * Handling the lack of the SimplixCore here...
        * Example possibilities
@@ -69,7 +62,7 @@ public class ExampleSimplixPlugin extends Plugin {
     SimplixInstaller
         .instance()
         .register(
-            getClass(),
+            ExampleApplication.class,
             new CommonSimplixModule(),
             new DynamicCommandsSimplixModule(this),
             new DynamicListenersSimplixModule(this));
