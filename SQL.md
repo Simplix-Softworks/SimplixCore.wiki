@@ -1,5 +1,5 @@
 # Bundled SQL library
-SimplixCore offers you to use a customizable library for sql operations. It's extensible and offers support for connection pools like [HikariCP](https://github.com/brettwooldridge/HikariCP). This library is inspired by [xkuyax](https://github.com/xkuyax) and is not working asynchronously. Please run queries and updates asynchronously yourself.
+SimplixCore offers you to use a customizable library for SQL operations. It's extensible and offers support for connection pools like [HikariCP](https://github.com/brettwooldridge/HikariCP). This library is inspired by [xkuyax](https://github.com/xkuyax) and is not working asynchronously. Please run queries and updates asynchronously yourself.
 
 ## Dependencies required
 At first you need to add the following dependency to your pom file.
