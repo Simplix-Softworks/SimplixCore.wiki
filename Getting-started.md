@@ -89,8 +89,7 @@ import dev.simplix.core.common.inject.SimplixInstaller;
 @ScanComponents("dev.simplix.core")
 public class ExampleSimplixApplication {
 
-  @Override
-  public void enable() {
+  public static void main(String[] args) {
     SimplixInstaller
         .instance()
         .register(getClass(), new CommonSimplixModule()/*, Other modules here*/);
