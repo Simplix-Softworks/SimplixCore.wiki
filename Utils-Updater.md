@@ -4,7 +4,7 @@ SimplixCore offers a way for automatic update checks and automatic update instal
 If you want to benefit from SimplixCore's version checking, you need to place a `updatepolicy.json` file into your resources folder. The file looks like that:
 ```json
 {  
-  "versionPattern": "regex-here"
+  "versionPattern": "regex-here",
   "versionFetcherClass": "dev.simplix.core.common.updater.SpigotMcResourceVersionFetcher",  
   "versionFetcher": {  
     "resourceId": "63778"  
