@@ -45,4 +45,4 @@ For Spigot & BungeeCord the SimplixCore works as a plugin. You don't have to sha
 
 ## Questions?
 We kindly welcome your inquiries at the [issues](https://github.com/Simplix-Softworks/SimplixCore/issues) section.
-We will also open our Discord server soon.
+For direct help, we welcome you to our [Discord server](https://discord.gg/ZTCGJVZ).
