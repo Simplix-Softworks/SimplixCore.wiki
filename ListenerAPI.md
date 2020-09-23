@@ -10,6 +10,7 @@ To just make use of the Listener API, no other dependencies than described in [g
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-api</artifactId>
   <version>1.0.0-SNAPSHOT</version>
+  <scope>provided</scope>
 </dependency>
 ```
 
