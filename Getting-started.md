@@ -67,7 +67,7 @@ This is the repository to use:
 </dependency>
 <dependency>
   <groupId>dev.simplix.core</groupId>
-  <artifactId>simplixcore-mineacraft-api</artifactId>
+  <artifactId>simplixcore-minecraft-api</artifactId>
   <version>1.0-SNAPSHOT</version>
   <scope>provided</scope>
 </dependency>
