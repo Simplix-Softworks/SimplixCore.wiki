@@ -90,6 +90,7 @@ This is the repository to use:
 import dev.simplix.core.common.CommonSimplixModule;
 import dev.simplix.core.common.aop.SimplixApplication;
 import dev.simplix.core.common.inject.SimplixInstaller;
+import dev.simplix.core.common.aop.ScanComponents;
 
 @SimplixApplication(
     name = "SimplixExample",
@@ -112,11 +113,18 @@ ExampleSimplixPlugin.java
 ```java
 import dev.simplix.core.common.CommonSimplixModule;
 import dev.simplix.core.common.aop.SimplixApplication;
+import dev.simplix.core.common.aop.ScanComponents;
 import dev.simplix.core.common.inject.SimplixInstaller;
 import dev.simplix.core.minecraft.bungeecord.quickstart.SimplixQuickStart;
 import net.md_5.bungee.api.ProxyServer;
 import net.md_5.bungee.api.plugin.Plugin;
 
+@SimplixApplication(
+    name = "SimplixExample",
+    version = "1.0.0",
+    authors = "SimplixSoftworks",
+    dependencies = "SimplixCore")
+@ScanComponents("dev.simplix.core")
 public class ExampleSimplixPlugin extends Plugin {
 
   @Override
