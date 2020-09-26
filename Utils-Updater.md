@@ -9,8 +9,8 @@ If you want to benefit from SimplixCore's version checking, you need to place a 
   "versionFetcher": {  
     "resourceId": "63778"  
   },  
-  "updateDownloaderClass": "dev.simplix.core.common.updater.UrlUpdateDownloader",  
-  "updateDownloader": {
+  "downloaderClass": "dev.simplix.core.common.updater.UrlUpdateDownloader",  
+  "downloader": {
     "url": "https://my-file-host.com/myplugin/latest.jar"  
   }  
 }
