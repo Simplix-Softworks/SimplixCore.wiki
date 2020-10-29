@@ -32,7 +32,7 @@ public final class ExampleModule extends AbstractSimplixModule {
   
   {
     registerComponentInterceptor(Listener.class, listener -> {  
-      log.info("A wild listener is passing by: "+listener.getClass().getName());  
+      log.info("A wild listener is passing by: " + listener.getClass().getName());  
       // Do listener registration and stuff  
     });  
   }
