@@ -46,13 +46,13 @@ This is the repository to use:
 <dependency>
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-api</artifactId>
-  <version>1.0-SNAPSHOT</version>
+  <version>1.0.0-SNAPSHOT</version>
   <scope>provided</scope>
 </dependency> 
 <dependency>
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-bungeecord-implementation</artifactId>
-  <version>1.0-SNAPSHOT</version>
+  <version>1.0.0-SNAPSHOT</version>
 </dependency>
 ```
 #### Spigot:
@@ -62,7 +62,7 @@ This is the repository to use:
 <dependency>
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-spigot-quickstart</artifactId>
-  <version>1.0-SNAPSHOT</version>
+  <version>1.0.0-SNAPSHOT</version>
 </dependency>
 <dependency>
   <groupId>dev.simplix.core</groupId>
@@ -73,13 +73,13 @@ This is the repository to use:
 <dependency>
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-api</artifactId>
-  <version>1.0-SNAPSHOT</version>
+  <version>1.0.0-SNAPSHOT</version> 
   <scope>provided</scope>
 </dependency>
 <dependency>
   <groupId>dev.simplix.core</groupId>
   <artifactId>simplixcore-minecraft-spigot-implementation</artifactId>
-  <version>1.0-SNAPSHOT</version>
+  <version>1.0.0-SNAPSHOT</version>
 </dependency>
 ```
 
