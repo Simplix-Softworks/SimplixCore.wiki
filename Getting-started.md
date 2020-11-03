@@ -95,8 +95,7 @@ import dev.simplix.core.common.aop.ScanComponents;
 @SimplixApplication(
     name = "SimplixExample",
     version = "1.0.0",
-    authors = "SimplixSoftworks",
-    dependencies = "SimplixCore")
+    authors = "SimplixSoftworks")
 @ScanComponents("dev.simplix.core")
 public class ExampleSimplixApplication {
 
@@ -104,6 +103,7 @@ public class ExampleSimplixApplication {
     SimplixInstaller
         .instance()
         .register(ExampleSimplixApplication.class, new CommonSimplixModule()/*, Other modules here*/);
+    SimplixInstaller.instance().install(Platform.STANDALONE);
   }
 }
 ```
