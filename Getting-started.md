@@ -103,7 +103,7 @@ public class ExampleSimplixApplication {
   public static void main(String[] args) {
     SimplixInstaller
         .instance()
-        .register(getClass(), new CommonSimplixModule()/*, Other modules here*/);
+        .register(ExampleSimplixApplication.class, new CommonSimplixModule()/*, Other modules here*/);
   }
 }
 ```
