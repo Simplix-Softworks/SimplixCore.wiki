@@ -42,7 +42,7 @@ import net.md_5.bungee.event.EventHandler;
 public class ExampleListener implements Listener {
 
   @EventHandler
-  public void chat(final ChatEvent chatEvent) {
+  public void chat(@NonNull ChatEvent chatEvent) {
 
   }
 }
