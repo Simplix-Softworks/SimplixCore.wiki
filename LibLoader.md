@@ -94,3 +94,9 @@ SimplixLibraries are libraries that can be loaded as SimplixApplications so they
 @SimplixApplication(name = "Example", version = "1.0", authors = "SimplixSoftworks", dependencies = "NAME-OF-LIBRARY-HERE")
 
 ```
+
+### Types
+- "library" (default) - Library that will only be available for the plugin that depends on it
+- "shared-library" - Library that will be available for all other plugins
+- "plugin" - A plugin that needs to be installed before your plugin starts
+
