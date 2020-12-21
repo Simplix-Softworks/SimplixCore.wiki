@@ -107,3 +107,26 @@ SimplixCore.instance().earlyLoadDependencies(getClass());
 - "shared-library" - Library that will be available for all other plugins
 - "plugin" - A plugin that needs to be installed before your plugin starts
 
+### Platform dependent libraries
+You can also depend on a library that will only load on a given platform.
+For example: 
+
+```json
+  "dependencies": [
+    {
+      "groupId": "dev.simplix.cirrus",
+      "artifactId": "cirrus-bungeecord",
+      "version": "1.0-SNAPSHOT",
+      "platform": "BUNGEECORD",
+      "type": "shared-library"
+    },
+    {
+      "groupId": "dev.simplix.cirrus",
+      "artifactId": "cirrus-spigot",
+      "version": "1.0-SNAPSHOT",
+      "platform": "SPIGOT",
+      "type": "shared-library"
+    }
+  ]
+```
+
