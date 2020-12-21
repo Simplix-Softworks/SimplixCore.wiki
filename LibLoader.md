@@ -95,6 +95,13 @@ SimplixLibraries are libraries that can be loaded as SimplixApplications so they
 
 ```
 
+### Early loading dependencies.
+If your plugin requires its dependencies during the startup, you can also load your dependencies early (instead of waiting for the SimplixCore to install it)
+
+```java
+SimplixCore.instance().earlyLoadDependencies(getClass());
+```
+
 ### Types
 - "library" (default) - Library that will only be available for the plugin that depends on it
 - "shared-library" - Library that will be available for all other plugins
