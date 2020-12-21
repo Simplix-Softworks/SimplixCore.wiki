@@ -22,7 +22,7 @@ Let's illustrate the usage of the dependency manager with a real-world example. 
 
 How would our dependencies.json look like now?
 
-```
+```json
 {
   "repositories": [
     {
@@ -42,14 +42,12 @@ How would our dependencies.json look like now?
     }
   ]
 }
-
 ```
 
 This is everything codewise we need. Now let's see what will happen when our application starts up.
 
 ```
 [18:51:54 INFO] [dev.simplix.core.common.libloader.SimpleLibraryLoader]: [Simplix | LibLoader] Loaded encapsulated library kotlinx-coroutines-core-1.3.9.jar for application Example
-
 ```
 
 ![](https://camo.githubusercontent.com/83d4e28343ec59c14487cd28c91d8c96f4a78003/68747470733a2f2f692e696d6775722e636f6d2f364f4f6d3045302e706e67)
@@ -58,7 +56,7 @@ This is everything codewise we need. Now let's see what will happen when our app
 
 You can also depend on plugins that will need to be enabled for your plugin to work. Let's assume that one of your plugins requires the [Protocolize](https://github.com/exceptionflug/protocolize) plugin to work.
 
-```
+```json
 {
   "repositories": [
     {
@@ -75,7 +73,6 @@ You can also depend on plugins that will need to be enabled for your plugin to w
     }
   ]
 }
-
 ```
 
 Now let's see the log output:
@@ -93,7 +90,7 @@ And now let's see our plugins folder.
 
 SimplixLibraries are libraries that can be loaded as SimplixApplications so they can make use of the dependency injection capabilities of the SimplixCore. To depend on a SimplixLibrary, you can simply add another dependency to the class you have annotated with the @SimplixApplication annotation.
 
-```
+```java
 @SimplixApplication(name = "Example", version = "1.0", authors = "SimplixSoftworks", dependencies = "NAME-OF-LIBRARY-HERE")
 
 ```
