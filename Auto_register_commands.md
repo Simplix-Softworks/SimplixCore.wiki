@@ -12,6 +12,16 @@ The extensions for the automatic command registration are located in platform-sp
 </dependency>
 ```
 
+#### Velocity
+```xml
+<dependency>
+    <groupId>dev.simplix</groupId>
+    <artifactId>simplixcore-minecraft-velocity-dynamiccommands</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <scope>provided</scope>
+</dependency>
+```
+
 #### Spigot
 ```xml
 <dependency>
