@@ -12,6 +12,16 @@ The extensions for the automatic listener registration are located in platform-s
 </dependency>
 ```
 
+#### Velocity
+```xml
+<dependency>
+    <groupId>dev.simplix.core</groupId>
+    <artifactId>simplixcore-minecraft-velocity-dynamiclisteners</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <scope>provided</scope>
+</dependency>
+```
+
 #### Spigot
 ```xml
 <dependency>
