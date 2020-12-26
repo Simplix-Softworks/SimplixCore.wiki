@@ -55,6 +55,35 @@ This is the repository to use:
   <version>1.0.0-SNAPSHOT</version>
 </dependency>
 ```
+
+#### Velocity:
+
+```xml
+<!-- If you wish to use it: The SimplixQuickStartModule QuickStartModule needs to be shaded -->
+<dependency>
+  <groupId>dev.simplix.core</groupId>
+  <artifactId>simplixcore-minecraft-velocity-quickstart</artifactId>
+  <version>1.0.0-SNAPSHOT</version>
+</dependency>
+<dependency>
+  <groupId>dev.simplix.core</groupId>
+  <artifactId>simplixcore-common-api</artifactId>
+  <version>1.0.0-SNAPSHOT</version>
+  <scope>provided</scope>
+</dependency>
+<dependency>
+  <groupId>dev.simplix.core</groupId>
+  <artifactId>simplixcore-minecraft-api</artifactId>
+  <version>1.0.0-SNAPSHOT</version> 
+  <scope>provided</scope>
+</dependency>
+<dependency>
+  <groupId>dev.simplix.core</groupId>
+  <artifactId>simplixcore-minecraft-velocity-implementation</artifactId>
+  <version>1.0.0-SNAPSHOT</version>
+</dependency>
+```
+
 #### Spigot:
 
 ```xml
@@ -108,7 +137,7 @@ public class ExampleSimplixApplication {
 }
 ```
 
-#### BungeeCord / Spigot [using the Quickstart module](https://github.com/Simplix-Softworks/SimplixCore/wiki/Using_The_Quick_Start_Module)
+#### BungeeCord / Spigot / Velocity [using the Quickstart module](https://github.com/Simplix-Softworks/SimplixCore/wiki/Using_The_Quick_Start_Module)
 ExampleSimplixPlugin.java
 ```java
 import dev.simplix.core.common.CommonSimplixModule;
