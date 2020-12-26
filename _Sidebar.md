@@ -11,7 +11,7 @@
  - Libraries 
    - [Basics](https://github.com/Simplix-Softworks/SimplixCore/wiki/Basics)
    - [Dynamic library loader](https://github.com/Simplix-Softworks/SimplixCore/wiki/LibLoader)
-   - [Create own libraries](https://github.com/Simplix-Softworks/SimplixCore/wiki/Create_Own_Library_Extentions)
+   - [Creating own libraries](https://github.com/Simplix-Softworks/SimplixCore/wiki/Create_Own_Library_Extentions)
    - [Libraries](https://github.com/Simplix-Softworks/SimplixCore/wiki/Libraries)
   - Utilities
     - [Converters](https://github.com/Simplix-Softworks/SimplixCore/wiki/Utils-Converters)
